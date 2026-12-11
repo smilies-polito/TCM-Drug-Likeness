@@ -30,6 +30,12 @@ archive/
 # Sorgenti del manoscritto e materiale di lavoro: non fanno parte della pipeline.
 PAPER/
 tmp_from_claude_skill/
+
+# Linee guida della rivista scaricate per la stesura: materiale di terzi, sotto
+# copyright dell'editore, non ridistribuibile.
+/jcisd8_authguide.pdf
+/ci0c01389.pdf
+/ci5b00180.pdf
 *.csv.orig
 attention_report.html
 paper-elsevier-*-comments-*.csv
@@ -37,3 +43,4 @@ paper-elsevier-*-comments-*.csv
 # Checkout di terze parti (EdgeSHAPer e la sua dipendenza rdkit_heatmaps). Nel container
 # arrivano da TCM.def; qui servono solo per eseguire fuori dal container.
 vendor/
+cover_letter.md
